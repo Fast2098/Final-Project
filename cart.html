@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="cart.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cart</title>
+</head>
+<body>
+    <header>
+        <img class="logo"  src="./aatbio_com_image_export_Nov_29_2025.png" alt="logo">
+        <nav>
+            <div>
+                <a href="./home.html">Home</a>
+                <a href="./catagory.html">Category</a>
+                <a href="./topseller.html">Top Seller</a>
+            </div>
+        </nav>
+        <a class="cart" href="./cart.html">Cart</a>
+    </header>
+    <main>
+
+        <h2 class="topheading">Your Shopping Cart</h2>
+    <div class="container"> 
+        <div class="product"> 
+            <div> 
+                <img src="./WhatsApp Image 2025-11-23 at 2.15.24 PM (1).jpeg" alt="Flex Kick Model A">
+                <p>Flex Kick Model A</p>
+                <p>Quantity: 1</p>
+                <p>Price: $130</p>
+                <button onclick="removed()">Remove</button>
+            </div>
+            <div> 
+                <img src="./WhatsApp Image 2025-11-23 at 2.15.25 PM.jpeg" alt="Flex Kick Model B">
+                <p>Flex Kick Model B</p>
+                <p>Quantity: 2</p>
+                <p>Price: $320</p>
+                <button onclick="removed()">Remove</button>
+            </div>
+        </div>
+            <div class="summary"> 
+                <div>
+                <h3>Products : $450</h3>
+                <h3>tax : $10</h3>
+                <h3>coupen code : $10</h3>
+                <h2>Total: $450</h2>
+                </div>
+                <button onclick="redirectToPage()">Proceed to Checkout</button>
+            </div>
+        </div>
+        </main>
+    </main>
+    <footer>
+        <p>&copy; 2024 Flex Kick. All rights reserved.</p>
+        <nav>
+            <a href="">Privacy Policy</a> |
+            <a href="">Terms of Service</a> |
+            <a href="">Contact Us</a>   
+            <a href="">Instagram</a>
+            <a href="">Gmail</a>
+        </nav>
+    </footer>
+</body>
+<script>
+        function redirectToPage() {
+            window.location.href = "./checkout.html"; 
+        }
+        function removed() {
+            window.alert("Item Removed.") ;
+            console.log("Item removed.");
+        }
+    </script>
+</html>

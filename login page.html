@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="login.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flex Kick</title>
+</head>
+<body>
+    <div class="main">
+        <div class="img">
+            <img src="./download (4).jpg" alt="">
+        </div>
+        <div class="log">
+            <h1>
+                Welcome to Flex Kick
+            </h1>
+            <h2>Login</h2>
+            <input type="text" placeholder="Enter your username or Email">
+            <input type="password" placeholder="Enter Password">
+            <p>Don't have an account? <a href="./signup.html">Sign Up</a> </p>
+            <button onclick="redirectToPage()">Login</button>
+        </div>
+    </div>
+</body>
+<script>
+        function redirectToPage() {
+            window.location.href = "./home.html";
+            window.alert("Login successfull.") ;
+            console.log("Login successfull. Welcome to FlexKick");
+        }
+    </script>
+</html>

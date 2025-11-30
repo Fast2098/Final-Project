@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="checkout.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout</title>
+</head>
+<body>
+    <header>
+        <img  src="" alt="logo">
+        <nav>
+            <div>
+                <a href="./home.html">Home</a>
+                <a href="./catagory.html">Category</a>
+                <a href="./topseller.html">Top Seller</a>
+            </div>
+        </nav>
+        <a class="cart" href="./cart.html">Cart</a>
+    </header>
+    <main>
+        <div class="checkout-container"> 
+            <form> 
+                <h2>Billing Details</h2>
+                <input type="text" placeholder="Full Name">
+                <input type="text" placeholder="Address">
+                <input type="text" placeholder="City">
+                <input type="text" placeholder="Postal Code">
+                <input type="text" placeholder="Country">
+                <input type="text" placeholder="Credit Card Number">
+
+            </form>
+            <div class="order-summary"> 
+                <h3>Order Summary</h3>
+                <p>Item Total: $450</p>
+                <p>Shipping: $20</p>
+                <h4>Total: $470</h4>
+                <button onclick="redirectToPage()">Place Order</button>
+            </div>
+        </div>
+    </main> 
+</body>
+<script>
+        function redirectToPage() {
+            window.location.href = "./home.html"; 
+         window.alert("Order placed successfully.Continue Shopping") ;
+            console.log("Order placed successfully.Continue Shopping");
+        }
+    </script>
+</html>
